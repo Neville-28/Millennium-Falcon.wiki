@@ -31,6 +31,27 @@ Serial.write('u'); }
 
 We use one device as the transmitter and the other one as the receiver. When we hit the button to transfer the data, the receiver will receive it and accelerate the motors on the drone. Different button point to the different motor. 
 
+```
+if (digitalRead(u) == HIGH) {
+    Serial.write('u');
+  }
+  if (digitalRead(d) == HIGH) {
+    Serial.write('d');
+  }
+  if (digitalRead(f) == HIGH) {
+      Serial.write('f');
+  }
+  if (digitalRead(b) == HIGH) {
+      Serial.write('b');
+  }
+  if (digitalRead(l) == HIGH) {
+      Serial.write('l');
+  }
+  if (digitalRead(r) == HIGH) {
+      Serial.write('r');
+  }
+```
+This is how we define our data to transmit.
 
 
 
