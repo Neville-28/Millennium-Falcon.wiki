@@ -12,6 +12,10 @@
 * [[Motor & ESC]]
 * [[Gyroscope]]
 
+**Project**
+* [[Finished]]
+* [[Demo]]
+
 **Reference**
 * [[Source]]
 * [[Contributions]]
