@@ -1,6 +1,6 @@
 ### Overview
 
-
+![](https://github.com/Neville-28/Millennium-Falcon/blob/master/1.jpg)
 
 We made our controller by two parts. XBee and shield. In this page,I will introduction the XBee. 
 
