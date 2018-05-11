@@ -10,11 +10,22 @@ This shield works as a standard Arduino.
 
 2.Plug the shield into the Arduino, now they work as a whole part.
 
-After this, we build the network and we can transfer data with each other.
+This is how the whole device looks like.
+![](https://cdn.sparkfun.com/assets/learn_tutorials/2/3/0/xbee-shield-action-iso-cropped.png)
+
+After this, we successufully build the network and we can transfer data with each other.
 
 The code is really simple.
+```
+digitalRead(pinMode);
+digitalWrite(data);
+```
 
-
+For example
+```
+if(digitalRead(u) == HIGH) {
+Serial.write('u'); }
+```
 
 
  
