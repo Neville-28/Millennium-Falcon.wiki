@@ -9,7 +9,7 @@ Wireless Communication
 
 ## Han:
 
-controller
+Controller
 
 Motor & ESC
 
