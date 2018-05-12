@@ -69,7 +69,7 @@ Using trig identity of xyz we can find the value of angle
 
 **Why we need both?**
 
-Accel values are not stable while the quad is vibaration(during flight)
+Accel values are not stable while the quad is vibration(during flight)
 
 Gyro values will drift over time
 
