@@ -51,3 +51,12 @@ gx -= gyro_x_cal;
   gz -= gyro_z_cal; 
 }
 ``` 
+**How to get the angle?**
+
+**Gyro**
+
+the set of gyro I have specifically choosen return 65.5* 1 degree/s
+
+The program is setting at 250 Hz before.
+
+Thus if we add all values together and divided by 250 we will get the excatly value of angle.
