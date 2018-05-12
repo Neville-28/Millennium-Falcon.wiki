@@ -12,6 +12,8 @@ However, when we combine everything together, we found that when the Gyroscope i
 
 1st DIP, microsecond change = angle^2
 
+Too much feedback after take off
+
 [Number 2](https://youtu.be/M0eiOj3mm90)
 
 [Number 3](https://youtu.be/PYJoD_DoOAo)
