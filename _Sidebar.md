@@ -8,7 +8,7 @@
 * [[Wireless SD Shield]]
 
 *Drone*
-* [[Fragment]]
+* [[Frame]]
 * [[Motor & ESC]]
 * [[Gyroscope]]
 
