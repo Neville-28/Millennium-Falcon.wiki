@@ -5,3 +5,6 @@ This is the finished project after we assembled.
 Here is a overview of our Drone.
 ![](https://github.com/Neville-28/Millennium-Falcon/blob/master/Whole.jpeg)
 
+It is our finished Wireless Controller
+
+
