@@ -37,4 +37,12 @@ flip really quick when angle goes up, but no drifting at low speed
 
 [Number 5](https://youtu.be/drM9kkNnyOQ)
 
+2nd DIP,microsecond change = angle * 15
+
+not enough feedbakc force when angle goes up
+
 [Number 6](https://youtu.be/i1pgN0O6Ftc)
+
+4th DIP, microsecond change = angle *15 When angle <30, = sqrt(angle^3) when angle >30
+
+too much rotational force after angle gets bigger
