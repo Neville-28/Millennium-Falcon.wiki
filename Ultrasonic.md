@@ -43,5 +43,17 @@ The ultrasonic is served for the changing of speed.
 
   When the ultrasonic detect something in front of the Drone. The the motors at the opposite of the ultrasonic will accelerate in order to change the direction to avoid crash.
 
+like
+```
+if(distance <=35){
+speedur=speedur+300;
+sppedul=speedul+300;
+}
+```
+Because, we found that in order to let the Drone move forward. The speed of front motors is smaller than that of the back motors. In order to avoid crash. We have to accelerate the speed of the front motors.
+
+Hit: we set the speed to change direction is 300.
+
+
 
 
