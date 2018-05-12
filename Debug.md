@@ -10,6 +10,8 @@ However, when we combine everything together, we found that when the Gyroscope i
 
 [Number 1](https://youtu.be/12aYi4htcy8)
 
+1st DIP, microsecond change = angle^2
+
 [Number 2](https://youtu.be/M0eiOj3mm90)
 
 [Number 3](https://youtu.be/PYJoD_DoOAo)
