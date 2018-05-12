@@ -55,8 +55,13 @@ gx -= gyro_x_cal;
 
 **Gyro**
 
-the set of gyro I have specifically choosen return 65.5* 1 degree/s
+the set of gyro I have specifically choose return 65.5* 1 degree/s
 
 The program is setting at 250 Hz before.
 
 Thus if we add all values together and divided by 250 we will get the excatly value of angle.
+
+**Accel**
+
+The set of accel I choose return 4000 / g
+Using trig identity of xyz we can find the value of angle
