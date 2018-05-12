@@ -73,5 +73,5 @@ Accel values are not stable while the quad is vibaration(during flight)
 
 Gyro values will drift over time
 
-thus, the best solution is combine both values(I use angleG*0.996+angleA*0.004= angle this time)
+thus, the best solution is combine both values(I use angleGX0.996+angleAX0.004= angle this time)
 
