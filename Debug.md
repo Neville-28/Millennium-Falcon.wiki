@@ -24,6 +24,10 @@ also, there are problem's of drifting
 
 [Number 3](https://youtu.be/PYJoD_DoOAo)
 
+3rd DIP, microsecond change = sqrt(angle^3)
+
+too much feedback, which result in flip really quick
+
 [Number 4](https://youtu.be/lVn5vikilW4)
 
 [Number 5](https://youtu.be/drM9kkNnyOQ)
