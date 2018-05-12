@@ -6,5 +6,6 @@ Here is a overview of our Drone.
 ![](https://github.com/Neville-28/Millennium-Falcon/blob/master/Whole.jpeg)
 
 It is our finished Wireless Controller
+![](https://github.com/Neville-28/Millennium-Falcon/blob/master/controller.jpeg)
 
 
