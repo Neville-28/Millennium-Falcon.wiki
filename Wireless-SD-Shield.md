@@ -29,7 +29,7 @@ Serial.write('u'); }
 
 ## How we use
 
-We use one device as the transmitter and the other one as the receiver. When we hit the button to transfer the data, the receiver will receive it and accelerate the motors on the drone. Different button point to the different motor. 
+We use one device as the transmitter and the other one as the receiver. When we hit the button to transfer the data, the receiver will receive it and accelerate and decelerate the motors on the Drone. Different button point to the different motor. 
 
 ```
 if (digitalRead(u) == HIGH) {
