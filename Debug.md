@@ -26,9 +26,14 @@ also, there are problem's of drifting
 
 3rd DIP, microsecond change = sqrt(angle^3)
 
-too much feedback, which result in flip really quick
+too much feedback, which result in flip really quick when angle goes up
 
 [Number 4](https://youtu.be/lVn5vikilW4)
+
+3rd DIP, microsecond change = sqrt(angle^3)
+
+flip really quick when angle goes up, but no drifting at low speed
+
 
 [Number 5](https://youtu.be/drM9kkNnyOQ)
 
