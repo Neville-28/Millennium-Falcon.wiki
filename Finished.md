@@ -17,6 +17,7 @@ The motor and ESC part.
 
 
 
-The main control part for the whole project.
+The main control part for the whole project. The thing on the side of the frame is Ultrasonic Sensor
+![](https://github.com/Neville-28/Millennium-Falcon/blob/master/Power.jpeg)
 
 
