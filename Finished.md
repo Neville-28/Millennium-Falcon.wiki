@@ -12,5 +12,11 @@ It is our finished Wireless Controller
 
 
 The motor and ESC part.
+![](https://github.com/Neville-28/Millennium-Falcon/blob/master/Motor.jpeg)
+
+
+
+
+The main control part for the whole project.
 
 
