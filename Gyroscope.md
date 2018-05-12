@@ -64,4 +64,14 @@ Thus if we add all values together and divided by 250 we will get the excatly va
 **Accel**
 
 The set of accel I choose return 4000 / g
+
 Using trig identity of xyz we can find the value of angle
+
+**Why we need both?**
+
+Accel values are not stable while the quad is vibaration(during flight)
+
+Gyro values will drift over time
+
+thus, the best solution is combine both values(I use angleG*0.996+angleA*0.004= angle this time)
+
