@@ -16,6 +16,12 @@ Too much feedback after take off
 
 [Number 2](https://youtu.be/M0eiOj3mm90)
 
+2nd DIP, microsecond change = angle * 15
+
+closest DIP, but DIP setting should not always be linear. So it won't work if the angle goes up. 
+
+also, there are problem's of drifting
+
 [Number 3](https://youtu.be/PYJoD_DoOAo)
 
 [Number 4](https://youtu.be/lVn5vikilW4)
