@@ -10,3 +10,4 @@ We decided to print the frame by part. We assembly the frame by ourselves.
 
 Here is the old version of our Drone. 
 
+![](https://github.com/Neville-28/Millennium-Falcon/blob/master/old_version1.jpeg)
