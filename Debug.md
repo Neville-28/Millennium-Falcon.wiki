@@ -8,3 +8,14 @@ However, when we combine everything together, we found that when the Gyroscope i
 
 ##Gyroscope
 
+[The first one](https://youtu.be/12aYi4htcy8)
+
+[The second one](https://youtu.be/M0eiOj3mm90)
+
+[The third](https://youtu.be/PYJoD_DoOAo)
+
+[Number 4](https://youtu.be/lVn5vikilW4)
+
+[Number 5](https://youtu.be/drM9kkNnyOQ)
+
+[Number six](https://youtu.be/i1pgN0O6Ftc)
